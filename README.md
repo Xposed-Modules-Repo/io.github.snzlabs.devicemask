@@ -1,5 +1,10 @@
 # Device Mask
 
+![version](https://img.shields.io/badge/version-v1.0.41-blue)
+![Android](https://img.shields.io/badge/Android-8.1%2B-green)
+![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
+![license](https://img.shields.io/badge/license-MIT-lightgrey)
+
 **Device Mask** is an LSPosed module that lets selected apps see a different
 device identity — model, manufacturer, country, operator, timezone, EID and
 SIM details — while the real device stays untouched. It is display-only
@@ -9,6 +14,13 @@ hardware, SIM and system values are never changed.
 - Package: `io.github.snzlabs.devicemask`
 - Current version: **1.0.41** (versionCode 82)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed / Vector
+- **No root permission needs to be granted to Device Mask itself.**
+
+## Preview
+
+| Device & Country | Full Privacy & Device IDs |
+|---|---|
+| ![Device Mask main screen](screenshots/01-main.jpg) | ![Device Mask privacy screen](screenshots/02-privacy.jpg) |
 
 ## What you can do with it
 
@@ -30,11 +42,13 @@ hardware, SIM and system values are never changed.
 
 1. Install Device Mask and activate it in LSPosed / Vector.
 2. Tick the target apps in LSPosed / Vector scope.
-3. Open Device Mask, tick the same apps in the Target apps list, pick a
-   model and country, and save.
+3. Open Device Mask, tick the same apps in the **Target apps** list, pick a
+   model and country, and save. (Both ticks are needed: LSPosed/Vector
+   scope **and** the in-app Target apps list.)
 4. Force-stop the target app and reopen it.
 
-No root permission needs to be granted to Device Mask itself.
+No root permission needs to be granted to Device Mask itself — just
+activate it in LSPosed / Vector and tick your target apps.
 
 ## Features
 
