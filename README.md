@@ -16,12 +16,6 @@ hardware, SIM and system values are never changed.
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed / Vector
 - **No root permission needs to be granted to Device Mask itself.**
 
-## Preview
-
-| Device & Country | Full Privacy & Device IDs |
-|---|---|
-| ![Device Mask main screen](screenshots/01-main.jpg) | ![Device Mask privacy screen](screenshots/02-privacy.jpg) |
-
 ## What you can do with it
 
 - **Spoof your device** — make any selected app see a different phone:
