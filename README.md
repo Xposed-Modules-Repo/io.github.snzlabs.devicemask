@@ -3,9 +3,7 @@
 Source / releases: https://github.com/SnzLabs/device-mask
 
 ![version](https://img.shields.io/badge/version-v1.0.42-blue)
-![Android](https://img.shields.io/badge/Android-
-
-8.1%2B-green)
+![Android](https://img.shields.io/badge/Android-8.1%2B-green)
 ![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
