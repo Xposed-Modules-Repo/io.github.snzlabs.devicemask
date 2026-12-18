@@ -1,7 +1,11 @@
 # Device Mask
 
-![version](https://img.shields.io/badge/version-v1.0.41-blue)
-![Android](https://img.shields.io/badge/Android-8.1%2B-green)
+Source / releases: https://github.com/SnzLabs/device-mask
+
+![version](https://img.shields.io/badge/version-v1.0.42-blue)
+![Android](https://img.shields.io/badge/Android-
+
+8.1%2B-green)
 ![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -12,7 +16,7 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `io.github.snzlabs.devicemask`
-- Current version: **1.0.41** (versionCode 82)
+- Current version: **1.0.42** (versionCode 83)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed / Vector
 - **No root permission needs to be granted to Device Mask itself.**
 
