@@ -4,7 +4,7 @@
 
 源码 / 发布：https://github.com/SnzLabs/device-mask
 
-![version](https://img.shields.io/badge/version-v1.0.43-blue)
+![version](https://img.shields.io/badge/version-v1.0.44-blue)
 ![Android](https://img.shields.io/badge/Android-8.1%2B-green)
 ![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -12,7 +12,17 @@
 **Device Mask** 是一款 LSPosed 模块，让所选应用看到不同的设备身份——型号、制造商、国家/地区、运营商、时区、EID 和 SIM 信息——而真实设备保持原样不受影响。这只是显示层面的伪装：检测/测试应用会显示你所选的数值，真实的 eSIM、硬件、SIM 和系统数值永远不会被更改。
 
 - 包名：`io.github.snzlabs.devicemask`
-- 当前版本：**1.0.43**（versionCode 84）
+- 当前版本：**1.0.44**（versionCode 85）
+
+## v1.0.44 更新内容
+- Diagnose 现在会以清晰的措辞显示真实、准确的状态
+- 可以轻松恢复之前的登录，并新增了复制用户名按钮
+- 通知现在也会出现在系统通知栏中
+- eSIM 支持现在完全遵循你的 EID 开关设置
+- 更新弹窗现在带有下载最新版本的按钮
+- 登录界面现在允许截图
+- 整体稳定性和可靠性改进
+
 - 系统要求：已 Root 的 Android（KernelSU 或 Magisk）+ LSPosed / Vector
 - **无需向 Device Mask 本身授予 Root 权限。**
 - 下载：[本仓库最新版本](https://github.com/Xposed-Modules-Repo/io.github.snzlabs.devicemask/releases/latest) · [源码仓库最新版本](https://github.com/SnzLabs/device-mask/releases/latest)
@@ -49,16 +59,26 @@
 - **逐功能开关**，可控制每一个伪装字段。
 - **一键全部随机（Random all）**——点一下即可在你所选的国家/地区内随机生成设备身份和 SIM/移动网络字段，并使用该国家/地区正确的电话号码格式。悬浮快捷按钮让你随时一键操作。
 - 兼容旧版 LSPosed 以及最新版本。
-- **Diagnose（诊断）**——查看真实测得的模块状态，隐私数值会打码显示。v1.0.43 已修复框架绑定（Framework binder），Diagnose 会显示 “Framework binder: bound ✓”，且伪装与实时设置刷新已修复，更改会在目标应用中生效。“How to apply（如何应用）”已移至 Premium 徽章旁的 ? 按钮中。
+- **Diagnose（诊断）**——查看真实测得的模块状态，隐私数值会打码显示。v1.0.44 已修复框架绑定（Framework binder），Diagnose 会显示 “Framework binder: bound ✓”，且伪装与实时设置刷新已修复，更改会在目标应用中生效。“How to apply（如何应用）”已移至 Premium 徽章旁的 ? 按钮中。
 - **Premium（高级版）**——免费版包含 10 款型号和 10 个国家/地区；Premium 解锁全部功能，包括时区和 EID 部分。
 
 ## 下载
 
-从[本仓库的最新版本页面](https://github.com/Xposed-Modules-Repo/io.github.snzlabs.devicemask/releases/latest)下载最新 APK，或从[源码仓库的最新版本页面](https://github.com/SnzLabs/device-mask/releases/latest)下载。当前版本：**1.0.43**（versionCode 84）。
+从[本仓库的最新版本页面](https://github.com/Xposed-Modules-Repo/io.github.snzlabs.devicemask/releases/latest)下载最新 APK，或从[源码仓库的最新版本页面](https://github.com/SnzLabs/device-mask/releases/latest)下载。当前版本：**1.0.44**（versionCode 85）
+
+## v1.0.44 更新内容
+- Diagnose 现在会以清晰的措辞显示真实、准确的状态
+- 可以轻松恢复之前的登录，并新增了复制用户名按钮
+- 通知现在也会出现在系统通知栏中
+- eSIM 支持现在完全遵循你的 EID 开关设置
+- 更新弹窗现在带有下载最新版本的按钮
+- 登录界面现在允许截图
+- 整体稳定性和可靠性改进
+。
 
 ## 注意事项
 
-- 如果你从使用旧签名密钥的非常旧的版本升级，请先卸载一次，再安装本版本（1.0.43）。
+- 如果你从使用旧签名密钥的非常旧的版本升级，请先卸载一次，再安装本版本（1.0.44）。
 - 这只是显示层面的伪装：真实的 eSIM、硬件、SIM 和系统数值永远不会被更改。
 - 源码 / 发布：https://github.com/SnzLabs/device-mask
 
