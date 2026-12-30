@@ -1,19 +1,46 @@
-[![English](https://img.shields.io/badge/Language-English-blue)](README.md) [![中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-red)](README.zh-CN.md)
+[![English](https://img.shields.io/badge/Language-English-blue)](README.md) [![中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-red)](README.zh-CN.md) 
 
 # Device Mask
 
-Source / releases: https://github.com/SnzLabs/device-mask
+Device Mask is an LSPosed module that changes what selected apps see as your device identity — model, brand, manufacturer, fingerprint, Android ID, IMEI, EID, SIM/eSIM, country, timezone and more. Pick from 1,177 real device models or enter custom values, and each target app sees the chosen identity while your real device stays untouched.
 
-![version](https://img.shields.io/badge/version-v1.0.46-blue)
-![Android](https://img.shields.io/badge/Android-8.1%2B-green)
-![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
+## Preview
 
-**Device Mask** is an LSPosed module that lets selected apps see a different
-device identity — model, manufacturer, country, operator, timezone, EID and
-SIM details — while the real device stays untouched. It is display-only
-spoofing: the checker or tester app shows the chosen values, the real eSIM,
-SIM and phone are never changed.
+| Home | Device | eSIM | Settings |
+|---|---|---|---|
+| ![Home](screenshots/home.png) | ![Device](screenshots/device.png) | ![eSIM](screenshots/esim.png) | ![Settings](screenshots/settings.png) |
+
+## Features
+
+- **Device identity** — model, brand, manufacturer, device, product, board, hardware, build fingerprint, Android version, SDK, security patch and more, from 1,177 device models across 21 brands and 44 countries, or fully custom values
+- **Identifiers** — Android ID, IMEI, MEID, serial, GAID, GSF ID, Widevine ID and vendor IDs (OAID/VAID/AAID, Samsung, Huawei, Xiaomi and others)
+- **eSIM / SIM** — enable **Enable eSIM support** to show a selected operator profile (operator, country, ICCID, IMSI, EID, MCC/MNC, roaming, SIM state) with a ready-to-scan activation QR code, or keep your real eSIM identity
+- **Location & time** — timezone, locale, country, GPS coordinates, Wi-Fi, Bluetooth and cell info
+- **Hardware** — CPU/SoC, GPU, RAM, storage, display, battery, sensors and cameras
+- **Per-app profiles** — a different identity for each target app, with randomize, import/export and backup
+- **Diagnose** — checks LSPosed scope, hook status, target apps and identifier leaks
+- **Safety & tools** — PIN lock with fingerprint unlock, hide app icon, QR tools
+
+## How to use
+
+1. Install the APK and enable **Device Mask** in LSPosed / Vector.
+2. In LSPosed, tick the target apps you want masked in the module scope.
+3. Open Device Mask, choose a device profile and a country / operator.
+4. Force-stop and reopen the target app — it now sees the masked identity.
+
+## Download
+
+- LSPosed Store: search **Device Mask** in LSPosed, or get the latest release from this repository's Releases.
+- Source & releases: https://github.com/SnzLabs/device-mask/releases
+
+## Requirements
+
+- Android 8.1+
+- LSPosed / Vector with libxposed API 101+
+
+## Package
+
+`io.github.snzlabs.devicemask`
 
 Current version: **1.0.46** (versionCode 87)
 
@@ -39,58 +66,15 @@ Current version: **1.0.46** (versionCode 87)
 - 目标应用选择和 scope 处理更流畅
 - 整体稳定性和可靠性改进
 
-Requires: Android 8.1+ · LSPosed / Vector with libxposed API 101+.
-
-## What it does
-
-Pick a device profile — from 1,177 real models or your own custom values —
-and apply it per target app. Target apps then read the profile's identity
-instead of the real one:
-
-- **1,177 device models** — 21 brands, 44 countries, searchable picker.
-- **Device identity** — model, manufacturer, brand, device, product, board,
-  hardware, build fingerprint, build ID, display, Android version, SDK,
-  security patch, build date, bootloader, radio.
-- **Identifiers** — Android ID, IMEI, MEID, serial, hardware serial,
-  advertising ID (GAID), GSF ID, Widevine DRM ID, MediaDRM ID, Firebase
-  Installation ID, installation / instance IDs, device ID, Build ID, display
-  ID, boot ID, network ID and vendor identifiers (OAID/VAID/AAID, Samsung
-  device ID, Huawei ODID, Xiaomi / Transsion / Vivo / Oppo / OnePlus IDs).
-- **eSIM / SIM** — "Enable eSIM support" (on by default) shows a selected
-  operator's eSIM profile: operator, country, ICCID, IMSI, EID, phone number,
-  MCC/MNC, network type, roaming and SIM state, plus a ready-to-scan
-  activation QR code. "Keep real eSIM" keeps your real eSIM's identity
-  (EID / ICCID / IMSI / number) while the device identity is still masked.
-- **Location & time** — timezone, locale / language, country, GPS / network
-  coordinates, Wi-Fi details (SSID / BSSID / MAC / IP / signal), Bluetooth
-  name / address, cell info (LAC / CID / TAC / PCI / EARFCN / ARFCN / signal).
-- **Hardware** — CPU / SoC, GPU, RAM, storage, display (resolution / density /
-  refresh rate), battery (level / status / health / temperature / voltage /
-  capacity / charge cycles), sensors, cameras, audio sample rates, Vulkan /
-  OpenGL, WebView user agent.
-- **Per-app profiles** — a different identity for each target app, with
-  custom values, randomize, import / export and profile backup.
-- **Scope helper** — search installed apps, tick them in the LSPosed scope,
-  and the module handles scope approval requests for you.
-- **Diagnose** — checks LSPosed scope, hook status, target apps and
-  identifier leaks.
-- **Safety & tools** — PIN lock with fingerprint unlock, hide app icon,
-  automatic backup, QR tools (scan / create / copy / save / share).
-
-## How to use
-
-1. Install the APK and enable **Device Mask** in LSPosed / Vector.
-2. In LSPosed, tick the target apps you want masked in the module scope.
-3. Open Device Mask, choose a device profile and a country / operator.
-4. Force-stop and reopen the target app — it now sees the masked identity.
-
 ## Notes
 
 - Display-only: no real eSIM, SIM or device data is modified.
 - Some apps cache identifiers; clear their storage after changing a profile.
-- Tested with LSPosed / Vector on Android 8.1 – 16.
+
+## Source
+
+https://github.com/SnzLabs/device-mask
 
 ## License
 
-MIT — see the source repository:
-https://github.com/SnzLabs/device-mask
+MIT
