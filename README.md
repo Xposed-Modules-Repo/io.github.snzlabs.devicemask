@@ -8,7 +8,7 @@ Device Mask is an LSPosed module that changes what selected apps see as your dev
 
 | Home | Device | eSIM | Settings |
 |---|---|---|---|
-| ![Home](screenshots/home.png) | ![Device](screenshots/device.png) | ![eSIM](screenshots/esim.png) | ![Settings](screenshots/settings.png) |
+| ![Home](https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/01-main.jpg) | ![Device](https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/03-device-ids.jpg) | ![eSIM](https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/05-sim1.jpg) | ![Settings](https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/02-privacy.jpg) |
 
 ## Features
 
