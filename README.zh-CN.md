@@ -11,6 +11,10 @@
 
 **Device Mask** 是一款 LSPosed 模块，让所选应用看到不同的设备身份——型号、制造商、国家/地区、运营商、时区、EID 和 SIM 信息——而真实设备保持原样不受影响。这只是显示层面的伪装：检测或测试应用会显示所选数值，真实 eSIM、SIM 和手机永远不会被更改。
 
+## 预览
+
+<img src="https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/01-main.jpg" width="200" alt="主页"> <img src="https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/03-device-ids.jpg" width="200" alt="设备"> <img src="https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/05-sim1.jpg" width="200" alt="eSIM"> <img src="https://raw.githubusercontent.com/SnzLabs/device-mask/main/screenshots/02-privacy.jpg" width="200" alt="设置">  
+
 - 包名：`io.github.snzlabs.devicemask`
 - 当前版本：**1.0.46**（versionCode 87）
 
