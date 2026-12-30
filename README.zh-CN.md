@@ -4,74 +4,55 @@
 
 源码 / 发布：https://github.com/SnzLabs/device-mask
 
-![version](https://img.shields.io/badge/version-v1.0.44-blue)
+![version](https://img.shields.io/badge/version-v1.0.46-blue)
 ![Android](https://img.shields.io/badge/Android-8.1%2B-green)
 ![LSPosed](https://img.shields.io/badge/LSPosed%20%2F%20Vector-module-teal)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**Device Mask** 是一款 LSPosed 模块，让所选应用看到不同的设备身份——型号、制造商、国家/地区、运营商、时区、EID 和 SIM 信息——而真实设备保持原样不受影响。这只是显示层面的伪装：检测/测试应用会显示你所选的数值，真实的 eSIM、硬件、SIM 和系统数值永远不会被更改。
+**Device Mask** 是一款 LSPosed 模块，让所选应用看到不同的设备身份——型号、制造商、国家/地区、运营商、时区、EID 和 SIM 信息——而真实设备保持原样不受影响。这只是显示层面的伪装：检测或测试应用会显示所选数值，真实 eSIM、SIM 和手机永远不会被更改。
 
 - 包名：`io.github.snzlabs.devicemask`
-- 当前版本：**1.0.44**（versionCode 85）
+- 当前版本：**1.0.46**（versionCode 87）
 
-## v1.0.44 更新内容
-- Diagnose 现在会以清晰的措辞显示真实、准确的状态
-- 可以轻松恢复之前的登录，并新增了复制用户名按钮
-- 通知现在也会出现在系统通知栏中
-- eSIM 支持现在完全遵循你的 EID 开关设置
-- 更新弹窗现在带有下载最新版本的按钮
-- 登录界面现在允许截图
+## v1.0.46 更新内容
+
+**修复 Android 17 和 Android 18 beta。已完整测试，工作正常。**
+
+- Android 17 支持：设备详情（设备名称、品牌、制造商、硬件、主板、产品、显示 ID）和指纹现在可在 Android 17 的目标应用中再次正确生效
+- 目标应用数量已修正：主页、提示消息和 Diagnose 现在显示 LSPosed scope 中真实勾选的应用数量
+- Scope 批准处理已修正：已在 LSPosed scope 中勾选的应用不再重复请求批准；仅新应用需要批准
+- 设备详情伪装覆盖更全面，包括系统属性读取
+- 目标应用选择和 scope 处理更流畅
 - 整体稳定性和可靠性改进
 
-- 系统要求：已 Root 的 Android（KernelSU 或 Magisk）+ LSPosed / Vector
-- **无需向 Device Mask 本身授予 Root 权限。**
-- 下载：[本仓库最新版本](https://github.com/Xposed-Modules-Repo/io.github.snzlabs.devicemask/releases/latest) · [源码仓库最新版本](https://github.com/SnzLabs/device-mask/releases/latest)
+要求：Android 8.1+ · LSPosed / Vector，libxposed API 101+。
 
-## 预览
+## 它能做什么
 
-<p>
-<img src="screenshots/preview-model.jpg" alt="Device Mask - 型号与国家/地区" width="300">
-<img src="screenshots/preview-privacy.jpg" alt="Device Mask - 隐私与设备 ID" width="300">
-</p>
+选择一个设备配置——来自 1,177 款真实型号，或使用你自己的自定义数值——并按目标应用应用。目标应用随后会读取配置中的身份，而不是真实身份：
 
-## 你可以用它做什么
-
-- **伪装你的设备**——让任何所选应用看到另一台手机：型号、制造商、品牌、指纹和设备代号，来自 1068 款真实型号。
-- **伪装你的位置和国家/地区**——GPS 坐标、国家/地区和时区会跟随你所选的国家/地区（220 个国家/地区、301 个时区）。
-- **伪装你的网络**——按 SIM 卡分别伪装运营商、运营商名称、MCC/MNC、SIM 序列号（ICCID）、IMSI 和电话号码。
-- **伪装你的 EID**——向应用显示的 eSIM 标识符可以改为所选设备对应的 EID。
-- **启用 eSIM 支持**——检查设备是否支持 eSIM 的应用会看到设备支持 eSIM。
-- **其余信息也能伪装**——IMEI、MAC 地址、WebView User-Agent 等，每一项都有独立的开关。
-
-## 使用方法（如何应用）
-
-1. 安装 Device Mask，并在 LSPosed / Vector 中启用它。
-2. 在 LSPosed / Vector 作用域中勾选目标应用。
-3. 打开 Device Mask，在 **Target apps（目标应用）** 列表中勾选相同的应用，选择型号和国家/地区，然后保存。（两处都要勾选：LSPosed/Vector 作用域 **以及** 应用内的 Target apps 列表。）
-4. 强制停止目标应用后重新打开。
-
-无需向 Device Mask 本身授予 Root 权限——只需在 LSPosed / Vector 中启用它并勾选目标应用。
-
-## 功能特性
-
-- **1068 款设备型号**，涵盖所有主流品牌，每款都附带真实的指纹和设备代号。
-- **220 个国家/地区**，附带运营商、拨号代码、时区和 GPS 坐标；**301 个时区**。
-- **逐功能开关**，可控制每一个伪装字段。
-- **一键全部随机（Random all）**——点一下即可在你所选的国家/地区内随机生成设备身份和 SIM/移动网络字段，并使用该国家/地区正确的电话号码格式。悬浮快捷按钮让你随时一键操作。
-- 兼容旧版 LSPosed 以及最新版本。
-- **Diagnose（诊断）**——查看真实测得的模块状态，隐私数值会打码显示。v1.0.43 已修复框架绑定（Framework binder），Diagnose 会显示 “Framework binder: bound ✓”，且伪装与实时设置刷新已修复，更改会在目标应用中生效。“How to apply（如何应用）”已移至 Premium 徽章旁的 ? 按钮中。
-- **Premium（高级版）**——免费版包含 10 款型号和 10 个国家/地区；Premium 解锁全部功能，包括时区和 EID 部分。
+- **1,177 款设备型号**——21 个品牌、44 个国家/地区，可搜索选择。
+- **设备身份**——型号、制造商、品牌、设备、产品、主板、硬件、构建指纹、构建 ID、显示、Android 版本、SDK、安全补丁、构建日期、bootloader、radio。
+- **标识符**——Android ID、IMEI、MEID、序列号、硬件序列号、广告 ID（GAID）、GSF ID、Widevine DRM ID、MediaDRM ID、Firebase Installation ID、安装 / 实例 ID、设备 ID、Build ID、显示 ID、boot ID、网络 ID 以及厂商标识符（OAID/VAID/AAID、三星设备 ID、华为 ODID、小米 / 传音 / Vivo / Oppo / 一加 ID）。
+- **eSIM / SIM**——“Enable eSIM support”（默认开启）会显示所选运营商的 eSIM 配置：运营商、国家/地区、ICCID、IMSI、EID、电话号码、MCC/MNC、网络类型、漫游和 SIM 状态，并提供可直接扫描的激活二维码。“Keep real eSIM”则保留你真实 eSIM 的身份（EID / ICCID / IMSI / 号码），同时设备身份仍被伪装。
+- **位置与时间**——时区、区域设置 / 语言、国家/地区、GPS / 网络坐标、Wi-Fi 信息（SSID / BSSID / MAC / IP / 信号）、蓝牙名称 / 地址、基站信息（LAC / CID / TAC / PCI / EARFCN / ARFCN / 信号）。
+- **硬件**——CPU / SoC、GPU、RAM、存储、显示（分辨率 / 密度 / 刷新率）、电池（电量 / 状态 / 健康度 / 温度 / 电压 / 容量 / 充电循环）、传感器、摄像头、音频采样率、Vulkan / OpenGL、WebView 用户代理。
+- **按应用配置**——为每个目标应用设置不同身份，支持自定义数值、随机生成、导入 / 导出和配置备份。
+- **Scope 助手**——搜索已安装应用，在 LSPosed scope 中勾选它们，模块会为你处理 scope 批准请求。
+- **Diagnose**——在 v1.0.43 中新增：更清晰、更真实的设置状态检查，包括所选设备 / 运营商 / 目标应用、哪些标识符被伪装、哪些真实信息仍会泄露，以及针对泄露的自动修复 / 重新生成。
+- **安全与工具**——PIN 锁与指纹解锁、隐藏应用图标、自动备份、二维码工具（扫描 / 创建 / 复制 / 保存 / 分享）。
+- **Premium 功能**——高级伪装与实时诊断等功能通过订阅解锁。
 
 ## 下载
 
-从[本仓库的最新版本页面](https://github.com/Xposed-Modules-Repo/io.github.snzlabs.devicemask/releases/latest)下载最新 APK，或从[源码仓库的最新版本页面](https://github.com/SnzLabs/device-mask/releases/latest)下载。当前版本：**1.0.44**（versionCode 85）。
+- LSPosed Store：在 LSPosed 中搜索 **Device Mask**，或从本仓库的 Releases 获取最新版本。
+- 源码与发布：https://github.com/SnzLabs/device-mask/releases
 
 ## 注意事项
 
-- 如果你从使用旧签名密钥的非常旧的版本升级，请先卸载一次，再安装本版本（1.0.44）。
-- 这只是显示层面的伪装：真实的 eSIM、硬件、SIM 和系统数值永远不会被更改。
-- 源码 / 发布：https://github.com/SnzLabs/device-mask
+- 如果目标应用在切换配置后仍显示旧值，请清除其存储（1.0.46）。
+- 仅显示层伪装：不会修改真实 eSIM、SIM 或设备数据。
 
 ## 许可证
 
-MIT——见 [LICENSE](LICENSE)。
+MIT
